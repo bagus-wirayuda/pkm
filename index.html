@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduModul - Platform Modul Ajar Terpercaya untuk Guru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-heading { font-family: 'Outfit', sans-serif; }
+        .bg-edu-blue { background-color: #0056b3; }
+        .text-edu-blue { color: #0056b3; }
+        .border-edu-blue { border-color: #0056b3; }
+        .hover-edu-blue:hover { background-color: #004494; }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-nav border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="flex items-center space-x-2 group">
+                <div class="w-10 h-10 bg-edu-blue rounded-xl flex items-center justify-center shadow-lg shadow-blue-200 group-hover:scale-110 transition-transform">
+                    <span class="text-white font-bold text-xl">EM</span>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-xl font-bold text-edu-blue tracking-tight leading-none">EduModul</span>
+                    <span class="text-[10px] font-bold text-gray-400 mt-1 tracking-[0.2em] uppercase">Marketplace</span>
+                </div>
+            </a>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="font-semibold text-edu-blue relative after:absolute after:bottom-[-22px] after:left-0 after:w-full after:h-1 after:bg-edu-blue after:rounded-full">Beranda</a>
+                <a href="explore.html" class="font-medium text-gray-500 hover:text-edu-blue transition-colors">Katalog</a>
+                <a href="about.html" class="font-medium text-gray-500 hover:text-edu-blue transition-colors">Tentang Kami</a>
+                <a href="blog.html" class="font-medium text-gray-500 hover:text-edu-blue transition-colors">Artikel</a>
+                <a href="faq.html" class="font-medium text-gray-500 hover:text-edu-blue transition-colors">FAQ</a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <div class="relative group">
+                    <button class="px-5 py-2 text-edu-blue font-bold hover:bg-edu-blue/5 rounded-xl transition-all flex items-center">
+                        Dashboard <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="absolute right-0 w-48 mt-2 py-2 bg-white rounded-2xl shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all">
+                        <a href="user/dashboard.html" class="block px-6 py-3 text-sm font-bold text-gray-700 hover:bg-blue-50 hover:text-edu-blue">Panel Penulis</a>
+                        <a href="konsumen/dashboard.html" class="block px-6 py-3 text-sm font-bold text-gray-700 hover:bg-blue-50 hover:text-edu-blue border-t border-gray-50">Panel Konsumen</a>
+                    </div>
+                </div>
+                <a href="register.html" class="px-7 py-3 bg-edu-blue text-white font-bold rounded-xl hover:bg-blue-700 shadow-xl shadow-blue-200 hover:-translate-y-0.5 transition-all">Mulai Gratis</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative pt-32 pb-20 overflow-hidden">
+        <div class="absolute top-0 right-0 -z-10 w-1/2 h-full bg-blue-50/50 rounded-bl-[100px]"></div>
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0">
+                <div class="inline-block px-4 py-1.5 mb-6 bg-blue-100 text-edu-blue text-sm font-bold rounded-full uppercase tracking-wider">
+                    #1 Platform Modul Ajar
+                </div>
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                    Tingkatkan Kualitas <span class="text-edu-blue">Pembelajaran</span> Tanpa Harus Repot.
+                </h1>
+                <p class="text-xl text-gray-600 mb-8 max-w-lg">
+                    Akses ribuan modul ajar berkualitas dari rekan guru di seluruh Indonesia. Mulai buat, bagikan, dan temukan materi terbaik untuk siswa Anda.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="explore.html" class="px-8 py-4 bg-edu-blue text-white font-bold rounded-xl text-center hover:shadow-xl hover:shadow-blue-200 transition-all">Jelajahi Modul</a>
+                    <a href="about.html" class="px-8 py-4 bg-white text-edu-blue border-2 border-edu-blue font-bold rounded-xl text-center hover:bg-blue-50 transition-all">Pelajari Lebih Lanjut</a>
+                </div>
+                <div class="mt-8 flex items-center space-x-4 text-gray-500">
+                    <div class="flex -space-x-3">
+                        <img src="https://i.pravatar.cc/100?u=1" class="w-10 h-10 rounded-full border-2 border-white" alt="User">
+                        <img src="https://i.pravatar.cc/100?u=2" class="w-10 h-10 rounded-full border-2 border-white" alt="User">
+                        <img src="https://i.pravatar.cc/100?u=3" class="w-10 h-10 rounded-full border-2 border-white" alt="User">
+                        <div class="w-10 h-10 rounded-full bg-gray-200 border-2 border-white flex items-center justify-center text-xs font-bold">10k+</div>
+                    </div>
+                    <span class="text-sm">Bergabung dengan 10,000+ Guru Hebat</span>
+                </div>
+            </div>
+            <div class="md:w-1/2 relative group">
+                <div class="absolute -top-10 -left-10 w-24 h-24 bg-blue-200/50 blur-3xl rounded-full"></div>
+                <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-blue-300/30 blur-3xl rounded-full"></div>
+                <img src="assets/img/hero.png" alt="EduModul Hero" class="relative rounded-3xl shadow-2xl border-4 border-white transition-transform duration-500 group-hover:scale-[1.02]">
+                <!-- Floating Card -->
+                <div class="absolute bottom-10 -left-12 bg-white p-4 rounded-2xl shadow-xl border border-gray-100 animate-bounce transition-all duration-1000">
+                    <div class="flex items-center space-x-3">
+                        <div class="p-2 bg-green-100 text-green-600 rounded-lg">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-500 font-medium">Modul Terjual</p>
+                            <p class="text-sm font-bold">2,450+ Modul</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-4xl font-bold mb-4 italic">Mengapa Memilih EduModul?</h2>
+                <p class="text-gray-600 text-lg">Solusi lengkap untuk membantu Guru dalam mempersiapkan materi pembelajaran dengan standar pendidikan terkini.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Feature 1 -->
+                <div class="p-8 rounded-3xl border border-gray-100 bg-gray-50 hover:bg-white hover:shadow-2xl hover:shadow-blue-100 transition-all group">
+                    <div class="w-14 h-14 bg-edu-blue/10 text-edu-blue rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Ribuan Modul Siap Pakai</h3>
+                    <p class="text-gray-600">Temukan berbagai modul ajar dari berbagai jenjang pendidikan, mata pelajaran, dan kurikulum.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="p-8 rounded-3xl border border-gray-100 bg-gray-50 hover:bg-white hover:shadow-2xl hover:shadow-blue-100 transition-all group">
+                    <div class="w-14 h-14 bg-green-100 text-green-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Tulis & Bagikan</h3>
+                    <p class="text-gray-600">Buat modul Anda sendiri menggunakan editor kami dan bagikan secara gratis atau berbayar kepada guru lain.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="p-8 rounded-3xl border border-gray-100 bg-gray-50 hover:bg-white hover:shadow-2xl hover:shadow-blue-100 transition-all group">
+                    <div class="w-14 h-14 bg-amber-100 text-amber-600 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">Terverifikasi & Berkualitas</h3>
+                    <p class="text-gray-600">Setiap modul yang dipublikasikan telah melalui proses review oleh admin untuk menjaga kualitas konten.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <h2 class="text-4xl font-bold mb-4">Kategori Populer</h2>
+                    <p class="text-gray-600">Cari modul berdasarkan mata pelajaran favorit Anda.</p>
+                </div>
+                <a href="explore.html" class="text-edu-blue font-bold flex items-center hover:underline mt-4 md:mt-0">
+                    Lihat Semua Kategori
+                    <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Cat 1 -->
+                <a href="explore.html?cat=matematika" class="group bg-white p-6 rounded-2xl flex items-center space-x-4 border border-gray-100 hover:shadow-lg transition-all">
+                    <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center font-bold text-xl group-hover:bg-edu-blue group-hover:text-white transition-colors">Σ</div>
+                    <span class="font-bold text-lg">Matematika</span>
+                </a>
+                <!-- Cat 2 -->
+                <a href="explore.html?cat=bahasa-indonesia" class="group bg-white p-6 rounded-2xl flex items-center space-x-4 border border-gray-100 hover:shadow-lg transition-all">
+                    <div class="w-12 h-12 bg-red-100 text-red-600 rounded-xl flex items-center justify-center font-bold text-xl group-hover:bg-red-600 group-hover:text-white transition-colors">A</div>
+                    <span class="font-bold text-lg">Bhd. Indonesia</span>
+                </a>
+                <!-- Cat 3 -->
+                <a href="explore.html?cat=ipa" class="group bg-white p-6 rounded-2xl flex items-center space-x-4 border border-gray-100 hover:shadow-lg transition-all">
+                    <div class="w-12 h-12 bg-green-100 text-green-600 rounded-xl flex items-center justify-center font-bold text-xl group-hover:bg-green-600 group-hover:text-white transition-colors">⚛</div>
+                    <span class="font-bold text-lg">Sains (IPA)</span>
+                </a>
+                <!-- Cat 4 -->
+                <a href="explore.html?cat=bahasa-inggris" class="group bg-white p-6 rounded-2xl flex items-center space-x-4 border border-gray-100 hover:shadow-lg transition-all">
+                    <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-xl flex items-center justify-center font-bold text-xl group-hover:bg-purple-600 group-hover:text-white transition-colors">En</div>
+                    <span class="font-bold text-lg">Bhs. Inggris</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Modules Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Modul Terpopuler</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Module Card -->
+                <div class="bg-white rounded-3xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col">
+                    <div class="relative h-48 bg-blue-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="Modul Image">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-edu-blue">Kurikulum Merdeka</div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">Matematika • SMP Kelas 7</span>
+                            <div class="flex text-amber-400">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <span class="text-xs font-bold text-gray-600 ml-1">4.9</span>
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2 hover:text-edu-blue cursor-pointer transition-colors"><a href="detail.html">Bilangan Bulat dan Operasi Hitung</a></h4>
+                        <p class="text-gray-500 text-sm mb-6 line-clamp-2">Modul komprehensif yang membahas konsep bilangan bulat dengan metode visual yang menarik untuk membantu pemahaman siswa.</p>
+                        
+                        <div class="mt-auto flex items-center justify-between border-t border-gray-50 pt-4">
+                            <div class="flex items-center space-x-2">
+                                <img src="https://i.pravatar.cc/100?u=author1" class="w-8 h-8 rounded-full border border-gray-100" alt="Author">
+                                <span class="text-xs font-medium text-gray-700">Drs. Budi Setiawan</span>
+                            </div>
+                            <span class="text-edu-blue font-bold">Rp 45.000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Repeat for demo -->
+                <div class="bg-white rounded-3xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col">
+                    <div class="relative h-48 bg-green-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="Modul Image">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-edu-blue">K13 Revisi</div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">Bahasa Inggris • SMA Kelas 10</span>
+                            <div class="flex text-amber-400">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <span class="text-xs font-bold text-gray-600 ml-1">4.8</span>
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2 hover:text-edu-blue cursor-pointer transition-colors"><a href="detail.html">Narrative Text: The Power of Storytelling</a></h4>
+                        <p class="text-gray-500 text-sm mb-6 line-clamp-2">Membantu siswa memahami struktur teks naratif melalui cerita rakyat nusantara dan mancanegara.</p>
+                        
+                        <div class="mt-auto flex items-center justify-between border-t border-gray-50 pt-4">
+                            <div class="flex items-center space-x-2">
+                                <img src="https://i.pravatar.cc/100?u=author2" class="w-8 h-8 rounded-full border border-gray-100" alt="Author">
+                                <span class="text-xs font-medium text-gray-700">Siti Aminah, M.Pd.</span>
+                            </div>
+                            <span class="text-edu-blue font-bold">Gratis</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl border border-gray-100 overflow-hidden shadow-sm hover:shadow-xl transition-all flex flex-col">
+                    <div class="relative h-48 bg-amber-100 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover" alt="Modul Image">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-edu-blue">Kurikulum Merdeka</div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">IPA • SD Kelas 4</span>
+                            <div class="flex text-amber-400">
+                                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+                                <span class="text-xs font-bold text-gray-600 ml-1">4.7</span>
+                            </div>
+                        </div>
+                        <h4 class="text-xl font-bold mb-2 hover:text-edu-blue cursor-pointer transition-colors"><a href="detail.html">Siklus Hidup Hewan & Tumbuhan</a></h4>
+                        <p class="text-gray-500 text-sm mb-6 line-clamp-2">Eksplorasi dunia biologi dasar dengan ilustrasi menarik dan lembar kerja praktik untuk siswa SD.</p>
+                        
+                        <div class="mt-auto flex items-center justify-between border-t border-gray-50 pt-4">
+                            <div class="flex items-center space-x-2">
+                                <img src="https://i.pravatar.cc/100?u=author3" class="w-8 h-8 rounded-full border border-gray-100" alt="Author">
+                                <span class="text-xs font-medium text-gray-700">Rahmat Hidayat</span>
+                            </div>
+                            <span class="text-edu-blue font-bold">Rp 25.000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="explore.html" class="inline-block px-10 py-4 border-2 border-edu-blue text-edu-blue font-bold rounded-2xl hover:bg-blue-50 transition-all">Lihat Ribuan Modul Lainnya</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="py-20 bg-blue-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-16">Apa Kata Rekan Guru?</h2>
+            
+            <div class="flex flex-col md:flex-row space-y-8 md:space-y-0 md:space-x-8">
+                <div class="bg-white p-10 rounded-3xl shadow-lg relative">
+                    <div class="absolute -top-6 left-10 w-12 h-12 bg-edu-blue text-white rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 7.55228 14.017 7V5C14.017 4.44772 14.4647 4 15.017 4H20.017C21.1216 4 22.017 4.89543 22.017 6V15C22.017 18.3137 19.3307 21 16.017 21H14.017ZM3.01697 21L3.01697 18C3.01697 16.8954 3.9124 16 5.01697 16H8.01697C8.56925 16 9.01697 15.5523 9.01697 15V9C9.01697 8.44772 8.56925 8 8.01697 8H4.01697C3.46468 8 3.01697 7.55228 3.01697 7V5C3.01697 4.44772 3.46468 4 4.01697 4H9.01697C10.1215 4 11.017 4.89543 11.017 6V15C11.017 18.3137 8.33065 21 5.01697 21H3.01697Z"></path></svg>
+                    </div>
+                    <p class="text-gray-600 mb-8 text-lg italic leading-relaxed">"EduModul sangat membantu saya dalam menyiapkan materi pembelajaran yang kreatif. Fitur buat modulnya juga sangat user-friendly."</p>
+                    <div class="flex items-center justify-center space-x-4">
+                        <img src="https://i.pravatar.cc/100?u=user1" class="w-12 h-12 rounded-full border-2 border-edu-blue" alt="Guru">
+                        <div class="text-left">
+                            <p class="font-bold">Ibu Maya</p>
+                            <p class="text-sm text-gray-500">Guru SD, Jakarta</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-10 rounded-3xl shadow-lg relative">
+                    <div class="absolute -top-6 left-10 w-12 h-12 bg-edu-blue text-white rounded-2xl flex items-center justify-center shadow-lg">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.8954 14.9124 16 16.017 16H19.017C19.5693 16 20.017 15.5523 20.017 15V9C20.017 8.44772 19.5693 8 19.017 8H15.017C14.4647 8 14.017 7.55228 14.017 7V5C14.017 4.44772 14.4647 4 15.017 4H20.017C21.1216 4 22.017 4.89543 22.017 6V15C22.017 18.3137 19.3307 21 16.017 21H14.017ZM3.01697 21L3.01697 18C3.01697 16.8954 3.9124 16 5.01697 16H8.01697C8.56925 16 9.01697 15.5523 9.01697 15V9C9.01697 8.44772 8.56925 8 8.01697 8H4.01697C3.46468 8 3.01697 7.55228 3.01697 7V5C3.01697 4.44772 3.46468 4 4.01697 4H9.01697C10.1215 4 11.017 4.89543 11.017 6V15C11.017 18.3137 8.33065 21 5.01697 21H3.01697Z"></path></svg>
+                    </div>
+                    <p class="text-gray-600 mb-8 text-lg italic leading-relaxed">"Penghasilan tambahan dari modul yang saya jual di sini cukup lumayan untuk menambah tabungan. Terima kasih EduModul!"</p>
+                    <div class="flex items-center justify-center space-x-4">
+                        <img src="https://i.pravatar.cc/100?u=user2" class="w-12 h-12 rounded-full border-2 border-edu-blue" alt="Guru">
+                        <div class="text-left">
+                            <p class="font-bold">Pak Andi</p>
+                            <p class="text-sm text-gray-500">Guru SMP, Bandung</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-edu-blue text-white pt-20 pb-10">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            <div class="col-span-1 md:col-span-1">
+                <a href="index.html" class="flex items-center space-x-2 mb-6">
+                    <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
+                        <span class="text-edu-blue font-bold text-xl">EM</span>
+                    </div>
+                    <span class="text-2xl font-bold tracking-tight">EduModul</span>
+                </a>
+                <p class="text-blue-100 mb-6 leading-relaxed">EduModul adalah ekosistem digital guru Indonesia untuk berbagi dan mengembangkan materi pembelajaran berkualitas.</p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-all"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.469h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.469h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg></a>
+                    <a href="#" class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center hover:bg-white/20 transition-all"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg></a>
+                </div>
+            </div>
+            <div>
+                <h5 class="font-bold text-lg mb-6">Menu Cepat</h5>
+                <ul class="space-y-4 text-blue-100">
+                    <li><a href="index.html" class="hover:text-white transition-colors">Beranda</a></li>
+                    <li><a href="explore.html" class="hover:text-white transition-colors">Katalog Modul</a></li>
+                    <li><a href="about.html" class="hover:text-white transition-colors">Tentang Kami</a></li>
+                    <li><a href="blog.html" class="hover:text-white transition-colors">Artikel Pendidikan</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold text-lg mb-6">Dukungan</h5>
+                <ul class="space-y-4 text-blue-100">
+                    <li><a href="faq.html" class="hover:text-white transition-colors">FAQ</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Hubungi Kami</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Syarat & Ketentuan</a></li>
+                    <li><a href="#" class="hover:text-white transition-colors">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold text-lg mb-6">Kontak</h5>
+                <ul class="space-y-4 text-blue-100">
+                    <li class="flex items-start space-x-3">
+                        <svg class="w-5 h-5 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <span>Jl. Pendidikan No. 123, Jakarta Selatan</span>
+                    </li>
+                    <li class="flex items-center space-x-3">
+                        <svg class="w-5 h-5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        <span>info@edumodul.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="container mx-auto px-6 pt-8 border-t border-white/10 text-center text-blue-200 text-sm">
+            <p>&copy; 2026 EduModul. Seluruh hak cipta dilindungi.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

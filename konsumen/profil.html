@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Saya - EduModul</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-heading { font-family: 'Outfit', sans-serif; }
+        .bg-edu-blue { background-color: #0056b3; }
+        .text-edu-blue { color: #0056b3; }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #f1f1f1; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #e2e8f0; border-radius: 10px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #cbd5e1; }
+    </style>
+</head>
+<body class="bg-gray-50 flex">
+
+    <!-- Sidebar -->
+    <aside class="w-72 bg-white min-h-screen border-r border-gray-100 flex flex-col fixed h-full z-30 scrollbar-hide">
+        <div class="p-8">
+            <a href="../index.html" class="flex items-center space-x-3 group">
+                <div class="w-10 h-10 bg-edu-blue rounded-xl flex items-center justify-center text-white font-bold shadow-lg shadow-blue-200 group-hover:rotate-12 transition-transform">EM</div>
+                <div class="flex flex-col">
+                    <span class="text-xl font-bold text-edu-blue leading-none">EduModul</span>
+                    <span class="text-[9px] font-bold text-gray-400 mt-1 uppercase tracking-widest text-shadow-sm">Panel Konsumen</span>
+                </div>
+            </a>
+        </div>
+
+
+        <nav class="flex-1 px-4 space-y-1.5 overflow-y-auto custom-scrollbar">
+            <div class="px-4 py-2 text-[10px] font-bold text-gray-400 uppercase tracking-[0.2em]">Utama</div>
+            <a href="dashboard.html" class="flex items-center space-x-3 px-4 py-3 text-gray-500 hover:text-edu-blue hover:bg-blue-50 rounded-2xl font-medium transition-all group">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                <span>Dashboard</span>
+            </a>
+            
+            <div class="px-4 py-4 text-[10px] font-bold text-gray-400 uppercase tracking-[0.2em]">Belanja Saya</div>
+            <a href="modul-dibeli.html" class="flex items-center space-x-3 px-4 py-3 text-gray-500 hover:text-edu-blue hover:bg-blue-50 rounded-2xl font-medium transition-all group">
+                <svg class="w-5 h-5 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path></svg>
+                <span>Modul Dibeli</span>
+            </a>
+            <a href="../explore.html" class="flex items-center space-x-3 px-4 py-3 text-gray-500 hover:text-edu-blue hover:bg-blue-50 rounded-2xl font-medium transition-all group border-2 border-dashed border-gray-100 mt-4">
+                <svg class="w-5 h-5 text-edu-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                <span class="font-bold">Cari Modul Baru</span>
+            </a>
+
+            <div class="px-4 py-4 text-[10px] font-bold text-gray-400 uppercase tracking-[0.2em]">Akun</div>
+            <a href="profil.html" class="flex items-center space-x-3 px-4 py-3 bg-edu-blue text-white shadow-lg shadow-blue-100 rounded-2xl font-bold transition-all">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path></svg>
+                <span>Profil Saya</span>
+            </a>
+            <a href="pengaturan.html" class="flex items-center space-x-3 px-4 py-3 text-gray-500 hover:text-edu-blue hover:bg-blue-50 rounded-2xl font-medium transition-all">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924-1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                <span>Pengaturan</span>
+            </a>
+        </nav>
+
+        <div class="p-6 border-t border-gray-50">
+            <a href="../login.html" class="flex items-center space-x-3 px-4 py-3 text-red-400 hover:bg-red-50 rounded-2xl transition-all">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"></path></svg>
+                <span class="text-sm font-bold">Keluar</span>
+            </a>
+        </div>
+    </aside>
+
+    <main class="flex-1 ml-72 p-8 min-h-screen">
+        <div class="max-w-4xl mx-auto">
+            <div class="bg-white rounded-3xl shadow-xl shadow-blue-50 border border-gray-100 overflow-hidden">
+                <div class="h-48 bg-gradient-to-r from-blue-600 to-edu-blue relative">
+                    <div class="absolute -bottom-16 left-10">
+                        <div class="relative group">
+                            <img src="https://ui-avatars.com/api/?name=Rahmat+Hidayat&background=random&size=128" class="w-32 h-32 rounded-3xl border-4 border-white shadow-lg object-cover" alt="User">
+                            <button class="absolute inset-0 bg-black/40 rounded-3xl opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center text-white">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pt-20 px-10 pb-10">
+                    <div class="flex justify-between items-start mb-10">
+                        <div>
+                            <h1 class="text-3xl font-bold text-gray-900">Rahmat Hidayat, S.Pd</h1>
+                            <p class="text-gray-500 font-medium mt-1">Pencari Modul • Bergabung sejak Jan 2026</p>
+                        </div>
+                        <a href="pengaturan.html" class="px-6 py-3 bg-gray-50 text-gray-700 font-bold rounded-xl hover:bg-gray-100 transition-all border border-gray-100">Edit Profil</a>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                        <div class="space-y-6">
+                            <h3 class="text-xs font-bold text-gray-400 uppercase tracking-widest">Informasi Dasar</h3>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Email</label>
+                                <p class="font-medium text-gray-900">rahmat.h@email.com</p>
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Instansi</label>
+                                <p class="font-medium text-gray-900">SMP Negeri 1 Jakarta</p>
+                            </div>
+                            <div>
+                                <label class="block text-xs text-gray-400 mb-1">Bio</label>
+                                <p class="text-gray-600 leading-relaxed">Guru Matematika yang selalu bersemangat menemukan metode ajar baru untuk siswa-siswi tercinta.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="space-y-6">
+                            <h3 class="text-xs font-bold text-gray-400 uppercase tracking-widest">Aktivitas Belajar</h3>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="p-4 bg-gray-50 rounded-2xl border border-gray-100 text-center">
+                                    <p class="text-2xl font-bold text-edu-blue">25</p>
+                                    <p class="text-[10px] font-bold text-gray-400 uppercase">Modul Dibeli</p>
+                                </div>
+                                <div class="p-4 bg-gray-50 rounded-2xl border border-gray-100 text-center">
+                                    <p class="text-2xl font-bold text-green-500">12</p>
+                                    <p class="text-[10px] font-bold text-gray-400 uppercase">Modul Selesai</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

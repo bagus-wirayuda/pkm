@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tinjau Modul - Admin EduModul</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .font-heading { font-family: 'Outfit', sans-serif; }
+        .bg-admin-blue { background-color: #003366; }
+        .text-admin-blue { color: #003366; }
+        .custom-scrollbar::-webkit-scrollbar { width: 4px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: rgba(255,255,255,0.05); }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 10px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.2); }
+    </style>
+</head>
+<body class="bg-gray-100 flex min-h-screen">
+
+    <!-- Admin Sidebar -->
+    <aside class="w-72 bg-admin-blue text-white flex flex-col fixed h-full z-30 shadow-2xl overflow-y-auto custom-scrollbar">
+        <div class="p-8 border-b border-white/5">
+            <a href="../index.html" class="flex items-center space-x-3 group">
+                <style>.logo-gradient { background: linear-gradient(135deg, #00C6FF 0%, #0072FF 100%); }</style>
+                <div class="w-10 h-10 logo-gradient rounded-xl flex items-center justify-center shadow-lg shadow-blue-900 group-hover:rotate-12 transition-transform">
+                    <span class="text-white font-bold text-sm">ADM</span>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-xl font-bold tracking-tight">EduModul</span>
+                    <span class="text-[10px] font-bold text-blue-300 uppercase tracking-widest">Admin Control</span>
+                </div>
+            </a>
+        </div>
+        
+        <nav class="flex-1 py-8 px-4 space-y-2">
+            <div class="px-4 py-2 text-[10px] font-bold text-white/40 uppercase tracking-[0.2em]">Dashboard</div>
+            <a href="dashboard.html" class="flex items-center space-x-3 px-4 py-3 text-blue-100 hover:bg-white/5 hover:text-white rounded-xl transition-all">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"></path></svg>
+                <span>Statistik Global</span>
+            </a>
+
+            <div class="px-4 py-8 text-[10px] font-bold text-white/40 uppercase tracking-[0.2em]">Manajemen Konten</div>
+            <a href="tinjau-modul.html" class="flex items-center space-x-3 px-4 py-3 bg-white/10 border-l-4 border-blue-400 font-bold rounded-r-xl transition-all">
+                <svg class="w-5 h-5 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <div class="flex items-center justify-between flex-1">
+                    <span>Tinjau Modul</span>
+                    <span class="px-2 py-0.5 bg-red-500 text-white text-[10px] font-bold rounded-full">5</span>
+                </div>
+            </a>
+            <a href="manajemen-modul.html" class="flex items-center space-x-3 px-4 py-3 text-blue-100 hover:bg-white/5 hover:text-white rounded-xl transition-all group">
+                <svg class="w-5 h-5 group-hover:scale-110 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                <span>Katalog Semua Modul</span>
+            </a>
+            <a href="manajemen-kategori.html" class="flex items-center space-x-3 px-4 py-3 text-blue-100 hover:bg-white/5 hover:text-white rounded-xl transition-all group">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h.01M7 3h5c.512 0 1.024.195 1.414.586l7 7c.781.781.781 2.047 0 2.828l-7 7c-.39.391-.902.586-1.414.586H7c-1.103 0-2-.897-2-2V7c0-1.103.897-2 2-2z"></path></svg>
+                <span>Kategori & Kurikulum</span>
+            </a>
+
+            <div class="px-4 py-6 text-[10px] font-bold text-white/40 uppercase tracking-[0.2em]">Sistem & Pengguna</div>
+            <a href="manajemen-pengguna.html" class="flex items-center space-x-3 px-4 py-3 text-blue-100 hover:bg-white/5 hover:text-white rounded-xl transition-all group">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+                <span>Database Guru</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 ml-72 min-h-screen">
+        <header class="bg-white border-b border-gray-200 px-8 py-4 flex justify-between items-center sticky top-0 z-10">
+            <div class="flex items-center space-x-4">
+                <h1 class="text-2xl font-bold text-gray-900">Antrian Peninjauan Modul</h1>
+                <span class="px-3 py-1 bg-red-100 text-red-600 text-[10px] font-bold rounded-full">5 PENDING</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <div class="relative">
+                    <input type="text" placeholder="Cari modul..." class="bg-gray-100 border-none rounded-xl px-4 py-2 text-sm focus:ring-2 focus:ring-blue-500 w-64">
+                </div>
+                <img src="https://ui-avatars.com/api/?name=Admin&background=003366&color=fff" class="w-8 h-8 rounded-full shadow-sm" alt="Admin">
+            </div>
+        </header>
+
+        <div class="p-8">
+            <div class="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="text-[10px] font-bold text-gray-400 uppercase tracking-widest border-b border-gray-100">
+                            <th class="px-8 py-5">Informasi Modul</th>
+                            <th class="px-8 py-5">Penulis (Guru)</th>
+                            <th class="px-8 py-5">Waktu Submit</th>
+                            <th class="px-8 py-5">Status</th>
+                            <th class="px-8 py-5">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-50">
+                        <!-- Pending Item 1 -->
+                        <tr class="hover:bg-gray-50/50 transition-colors">
+                            <td class="px-8 py-6">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-12 h-12 rounded-xl bg-orange-100 flex items-center justify-center text-orange-600">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-gray-900 leading-none mb-1">Dinamika Fluida & Bernoulli</p>
+                                        <p class="text-[10px] font-bold text-gray-400 uppercase">SMA • FISIKA</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="px-8 py-6">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 rounded-full bg-gray-200 border-2 border-white shadow-sm overflow-hidden">
+                                        <img src="https://ui-avatars.com/api/?name=Rendi+Wijaya" alt="Avatar">
+                                    </div>
+                                    <span class="text-xs font-bold text-gray-700">Rendi Wijaya, S.Pd</span>
+                                </div>
+                            </td>
+                            <td class="px-8 py-6">
+                                <span class="text-xs text-gray-500 font-medium tracking-tight">Hari ini, 10:45</span>
+                            </td>
+                            <td class="px-8 py-6">
+                                <span class="px-3 py-1 bg-yellow-50 text-yellow-600 text-[10px] font-bold rounded-full border border-yellow-100 uppercase">Pending</span>
+                            </td>
+                            <td class="px-8 py-6">
+                                <div class="flex items-center space-x-2">
+                                    <button class="px-4 py-2 bg-blue-600 text-white text-xs font-bold rounded-xl hover:bg-blue-700 transition-all shadow-sm shadow-blue-200">Setujui</button>
+                                    <button class="p-2 text-gray-400 hover:text-red-600 hover:bg-red-50 rounded-xl transition-all"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg></button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <!-- Pending Item 2 -->
+                        <tr class="hover:bg-gray-50/50 transition-colors">
+                            <td class="px-8 py-6">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-12 h-12 rounded-xl bg-purple-100 flex items-center justify-center text-purple-600">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-gray-900 leading-none mb-1">Puisi Kontemporer Indonesia</p>
+                                        <p class="text-[10px] font-bold text-gray-400 uppercase">SMA • BAHASA</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="px-8 py-6">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 rounded-full bg-gray-200 border-2 border-white shadow-sm overflow-hidden">
+                                        <img src="https://ui-avatars.com/api/?name=Siti+Aminah" alt="Avatar">
+                                    </div>
+                                    <span class="text-xs font-bold text-gray-700">Siti Aminah, M.Pd</span>
+                                </div>
+                            </td>
+                            <td class="px-8 py-6">
+                                <span class="text-xs text-gray-500 font-medium tracking-tight">Kemarin, 14:20</span>
+                            </td>
+                            <td class="px-8 py-6">
+                                <span class="px-3 py-1 bg-yellow-50 text-yellow-600 text-[10px] font-bold rounded-full border border-yellow-100 uppercase">Pending</span>
+                            </td>
+                            <td class="px-8 py-6">
+                                <div class="flex items-center space-x-2">
+                                    <button class="px-4 py-2 bg-blue-600 text-white text-xs font-bold rounded-xl hover:bg-blue-700 transition-all shadow-sm shadow-blue-200">Setujui</button>
+                                    <button class="p-2 text-gray-400 hover:text-red-600 hover:bg-red-50 rounded-xl transition-all"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg></button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <!-- Approved Item Sample (for visual context) -->
+                        <tr class="bg-gray-50/30 opacity-60">
+                            <td class="px-8 py-6">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600">
+                                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class="text-sm font-bold text-gray-900 leading-none mb-1">Aljabar Menyenangkan</p>
+                                        <p class="text-[10px] font-bold text-gray-400 uppercase">SMP • MATEMATIKA</p>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class="px-8 py-6">
+                                <div class="flex items-center space-x-3">
+                                    <div class="w-8 h-8 rounded-full bg-gray-200 border-2 border-white shadow-sm overflow-hidden">
+                                        <img src="https://ui-avatars.com/api/?name=Budi+Setiawan" alt="Avatar">
+                                    </div>
+                                    <span class="text-xs font-bold text-gray-700">Drs. Budi Setiawan</span>
+                                </div>
+                            </td>
+                            <td class="px-8 py-6">
+                                <span class="text-xs text-gray-500 font-medium tracking-tight">2 Hari lalu</span>
+                            </td>
+                            <td class="px-8 py-6">
+                                <span class="px-3 py-1 bg-green-50 text-green-600 text-[10px] font-bold rounded-full border border-green-100 uppercase">Live</span>
+                            </td>
+                            <td class="px-8 py-6">
+                                <div class="flex items-center space-x-2">
+                                    <button class="p-2 text-gray-400 hover:text-edu-blue hover:bg-white rounded-xl transition-all"><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg></button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Quick Review Policy -->
+            <div class="mt-8 bg-blue-900 rounded-3xl p-8 text-white flex items-center justify-between">
+                <div>
+                    <h3 class="text-xl font-bold mb-2">Kebijakan Peninjauan</h3>
+                    <p class="text-blue-200 text-sm max-w-xl">Semua modul harus melewati tinjauan kualitas konten, kejelasan video, dan kesesuaian kurikulum sebelum dipublikasikan ke marketplace publik.</p>
+                </div>
+                <button class="bg-white text-blue-900 px-6 py-3 rounded-2xl font-bold hover:bg-blue-50 transition-all flex items-center space-x-2">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                    <span>Pelajari Standar</span>
+                </button>
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
